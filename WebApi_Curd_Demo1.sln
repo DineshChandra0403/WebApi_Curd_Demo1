@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApi_Curd_Demo1", "WebApi_Curd_Demo1\WebApi_Curd_Demo1.csproj", "{AC47E94A-CF34-4DB8-A320-4AEB32B0202D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC47E94A-CF34-4DB8-A320-4AEB32B0202D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC47E94A-CF34-4DB8-A320-4AEB32B0202D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC47E94A-CF34-4DB8-A320-4AEB32B0202D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC47E94A-CF34-4DB8-A320-4AEB32B0202D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1AD4962D-0248-4B92-B2D4-87EF99858630}
+	EndGlobalSection
+EndGlobal
